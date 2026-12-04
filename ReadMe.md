@@ -439,8 +439,8 @@ delve into the realm of zero-shot learning in computer vision, covering aspects 
 <summary> <h2>📕 Computer Vision Resources </h2> </summary>
 
 ##  🔹Chapter1: - **Free Courses**
-| Title/link| Description | Reading Status |
-|---|---|---|
+| Title/link| Description | Reading Status |Extra Resouces|
+|---|---|---|---|
 |[**✅1- Deep Learning for Computer Vision**](https://www.youtube.com/watch?v=0nqvO3AM2Vw&list=PL5-TkQAfAZFbzxjBHtzdVCWE0Zbhomg7r&index=3?fbclid=IwZXh0bgNhZW0CMTAAAR2J9tEPD3kPegVzCWQ0WkBYSS6go_0G0PjRSaNojiOjDG85ccS45lZGyBE_aem_Ack4D65TusReJ6ybfh6ZIy9MXZ6ezPKugIzvqWZO2HtMW1C4Y38SpzlpjSzB4pr4-X4tFDusPKaI4SeieXZKMIcn)|by Michigan Online,Youtube| Pending|
 |[**✅2- Introduction to Computer Vision**](https://www.udacity.com/enrollment/ud810)|by Michigan Online,Youtube, Basic of Computer Vision| Inprogress|
 |[**✅2- Introduction of Computer Science**](https://www.udacity.com/enrollment/ud810)|It is free course and it contain notes and video| Inprogress|
@@ -452,7 +452,7 @@ delve into the realm of zero-shot learning in computer vision, covering aspects 
 |[**✅8-Computer Vision with Embedded Machine Learning**](https://www.coursera.org/learn/computer-vision-with-embedded-machine-learning?irclickid=wHVwSVSvAxycRa02tazz-V1JUku1qMWWGQ0W2o0&irgwc=1&afsrc=1&utm_medium=partners&utm_source=impact&utm_campaign=3310965&utm_content=b2c&utm_campaignid=MLTUT&utm_term=14726_CR_1164545_#modules)|Highly recommend for anyone working on self-driving projects, OpenCV practice, or just learning how CV pipelines are structured in real-world scenarios.|
 |[**✅9-CS 198-126: Modern Computer Vision Fall 2022 (UC Berkeley)**](https://www.youtube.com/playlist?list=PLzWRmD0Vi2KVsrCqA4VnztE4t71KnTnP5)|Highly recommend for anyone working on self-driving projects, OpenCV practice, or just learning how CV pipelines are structured in real-world scenarios.|
 |[**✅10-Computer Science courses with video lectures)**](https://github.com/Developer-Y/cs-video-courses/blob/master/README.md#computer-vision)|Highly recommend for anyone working on self-driving projects, OpenCV practice, or just learning how CV pipelines are structured in real-world scenarios.|
-|[**✅11-CS231n: Deep Learning for Computer Vision**](https://cs231n.github.io/)|Highly recommend for anyone working on self-driving projects, OpenCV practice, or just learning how CV pipelines are structured in real-world scenarios.|
+|[**✅11-CS231n: Deep Learning for Computer Vision**⭐](https://cs231n.github.io/)|Highly recommend for anyone working on self-driving projects, OpenCV practice, or just learning how CV pipelines are structured in real-world scenarios.|Pending|[1](https://cs231n.stanford.edu/)|
 |[**✅12-Introduction to Computer Vision**](https://www.cs.cornell.edu/courses/cs5670/2025sp/lectures/)|Highly recommend for anyone working on self-driving projects, OpenCV practice, or just learning how CV pipelines are structured in real-world scenarios.|
 |[**✅13-Computer Vision Course by hugging face**](https://huggingface.co/learn/computer-vision-course/unit0/welcome/welcome)|we’ll cover everything from the basics to the latest advancements in computer vision.|[Github](https://github.com/huggingface/computer-vision-course/tree/main)|
 |[**✅14-Introduction to Computer Vision and Image Processing by coursera**](https://www.coursera.org/learn/introduction-computer-vision-watson-opencv?irclickid=RIMwY4SGUxycUVyXND0fZwm4UkuSMZQ473AAU80&irgwc=1&afsrc=1&utm_medium=partners&utm_source=impact&utm_campaign=3401872&utm_content=b2c&utm_campaignid=thecleverprogrammer&utm_term=14726_CR_1164545_)|we’ll cover everything from the basics to the latest advancements in computer vision.|[Github](https://github.com/huggingface/computer-vision-course/tree/main)|
